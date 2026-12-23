@@ -60,7 +60,7 @@ sections:
 
         <div class="dj-emoji-list">
 
-        - 🎉 **Dec 2026** · Our new preprint on SIGMMA, a multimodal model that reveals hidden molecular and cellular states from routine H&E slides across multiple spatial scales, is out on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.17.774243v1) (joint first author; [code](https://github.com/Lotfollahi-lab/SIGMMA), [LinkedIn post](https://lnkd.in/p/eB8SDF-W)).
+        - 🎉 **Dec 2026** · Our new preprint on SIGMMA, a multimodal model that reveals hidden molecular and cellular states from routine H&E slides across multiple spatial scales, is out on [bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.17.774243v1) (project lead; [code](https://github.com/Lotfollahi-lab/SIGMMA), [LinkedIn post](https://lnkd.in/p/eB8SDF-W)).
         - 🎉 **Sep 2026** · LocoGen, a locality-aware generative model for designing regulatory DNA, was accepted to [NeurIPS 2026](https://arxiv.org/abs/2610.41736).
         - 🎉 **Jul 2026** · Selected as one of 500 participants from over 6,000 applicants in the Anthropic × Gladstone Claude Life Sciences Hackathon, where I built a generative model that infers missing cell states across time points ([LinkedIn post](https://dabinjeong.github.io/cell_dynamics_flow_demo/)).
         - 🎉 **Jun 2026** · SIGMMA was accepted to the [ICML FM4LS/SD4H workshop](https://icml.cc/virtual/2026/72055); a journal version coming soon!
